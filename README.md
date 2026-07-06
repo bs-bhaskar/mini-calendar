@@ -6,7 +6,7 @@ A simple and responsive **Dynamic Calendar** built using **HTML, CSS, and JavaSc
 
 ## 🚀 Live Demo
 
-🔗 **Live Website:** https://your-live-link-here
+🔗 **Live Website:** https://mini-calendar-sand.vercel.app/
 
 
 ---
@@ -62,7 +62,7 @@ Dynamic-Calendar/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/dynamic-calendar.git
+git clone https://github.com/bs-bhaskar/mini-calendar.git
 ```
 
 2. Open the project folder.
